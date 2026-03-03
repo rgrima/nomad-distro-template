@@ -2538,7 +2538,7 @@ requires-dist = [
     { name = "nomad-north-jupyter", marker = "extra == 'plugins'", specifier = ">=0.2.1" },
     { name = "nomad-parser-plugins-atomistic", marker = "extra == 'plugins'", specifier = "==1.0.10" },
     { name = "nomad-parser-plugins-database", marker = "extra == 'plugins'", specifier = "==1.1.3" },
-    { name = "nomad-parser-plugins-electronic", marker = "extra == 'plugins'", specifier = "==1.0.14" },
+    { name = "nomad-parser-plugins-electronic", marker = "extra == 'plugins'", specifier = "==1.0.15" },
     { name = "nomad-parser-plugins-workflow", marker = "extra == 'plugins'", specifier = "==1.1.12" },
     { name = "nomad-schema-plugin-simulation-workflow", marker = "extra == 'plugins'", specifier = "==1.0.11" },
     { name = "nomad-simulation-apps", marker = "extra == 'plugins'", specifier = "==0.1.2" },
@@ -2691,7 +2691,7 @@ wheels = [
 
 [[package]]
 name = "nomad-parser-plugins-electronic"
-version = "1.0.14"
+version = "1.0.15"
 source = { registry = "https://gitlab.mpcdf.mpg.de/api/v4/projects/2187/packages/pypi/simple" }
 dependencies = [
     { name = "h5py" },
@@ -2706,9 +2706,9 @@ dependencies = [
     { name = "pydantic" },
     { name = "pyyaml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/09/17/ac90303219efe7ff3378b45b57d4f64af876533eb5c1e6d052a80a49331d/nomad_parser_plugins_electronic-1.0.14.tar.gz", hash = "sha256:62b13fb6453d7d2dd7de300a6c44b5f3099b38501b47a000177ca8316481c25a", size = 84021206, upload-time = "2026-01-27T08:58:28.56Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/20/aa/b5abd839b6b9f1b3e2acfa9c27335ed892ae4053752832149c9915a97875/nomad_parser_plugins_electronic-1.0.15.tar.gz", hash = "sha256:33e9cf55358c5130859bc9975bac6720673655098181da47c08787eb0d270b99", size = 84075488, upload-time = "2026-02-27T12:56:30.904Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/92/35/9c5f2cf309d0c9bfb3e824fe1647b9eeecb194eadc3333c745fce33cbb3e/nomad_parser_plugins_electronic-1.0.14-py3-none-any.whl", hash = "sha256:0223941795c1e13fbea0329ac2bc2f4c56827e8aad64aafc0687d28669d35b5e", size = 1181690, upload-time = "2026-01-27T08:58:26.117Z" },
+    { url = "https://files.pythonhosted.org/packages/7a/81/ad20e288ecbec1df738231a71857fc1511b094eb749429b6237c3fa29c1b/nomad_parser_plugins_electronic-1.0.15-py3-none-any.whl", hash = "sha256:70e9e6690c4c2bb883c23637dc164b127d876fc9a3efbe151c30b607d314d643", size = 1181954, upload-time = "2026-02-27T12:56:27.242Z" },
 ]
 
 [[package]]
