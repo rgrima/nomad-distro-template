@@ -30,7 +30,7 @@ repository = "https://github.com/rgrima/nomad-distro-template"
 # Add your plugins to the list below.
 plugins = [
  "nomad-north-jupyter>=0.2.1",
- "nomad-simulations==0.6.0", 
+ "nomad-simulations==0.7.0", 
  "nomad-simulation-apps==0.1.2", 
  "nomad-parser-plugins-electronic==1.0.14", 
  "nomad-parser-plugins-atomistic==1.0.10", 
